@@ -22,7 +22,7 @@ from app.graph import build_graph
 from app.handoffs import list_open_handoffs, resolve_handoff, save_handoff
 
 logging.basicConfig(level=logging.INFO)
-logger = logging.getLogger("resolveai")
+logger = logging.getLogger("SupportAgent")
 
 HANDOFF_REPLY = (
     "I'm not sure about this one, so I've passed it to a teammate. They'll reply here shortly."
@@ -39,7 +39,7 @@ async def lifespan(app: FastAPI) -> AsyncGenerator[None]:
     pool.close()
 
 
-app = FastAPI(title="ResolveAI", lifespan=lifespan)
+app = FastAPI(title="SupportAgent", lifespan=lifespan)
 
 
 # ---- Request and response shapes ------------------------------------------

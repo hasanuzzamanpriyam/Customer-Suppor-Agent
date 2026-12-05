@@ -1,7 +1,7 @@
 [project]
-name = "resolveai"
+name = "SupportAgent"
 version = "0.1.0"
-description = "ResolveAI: a customer support agent built with LangGraph, FastAPI, ChromaDB and Postgres"
+description = "SupportAgent: a customer support agent built with LangGraph, FastAPI, ChromaDB and Postgres"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [

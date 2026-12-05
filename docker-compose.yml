@@ -2,9 +2,9 @@ services:
   db:
     image: postgres:18
     environment:
-      POSTGRES_USER: resolveai
-      POSTGRES_PASSWORD: resolveai
-      POSTGRES_DB: resolveai
+      POSTGRES_USER: SupportAgent
+      POSTGRES_PASSWORD: SupportAgent
+      POSTGRES_DB: SupportAgent
     ports:
       - "5432:5432"
     volumes:

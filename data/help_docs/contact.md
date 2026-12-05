@@ -1,7 +1,7 @@
 # Contacting support
 
 ## Support hours
-Our assistant ResolveAI answers questions 24/7. Human agents are available Monday to Friday, 8 am to 8 pm Eastern Time, and Saturday 10 am to 4 pm. We're closed on Sundays and US public holidays.
+Our assistant SupportAgent answers questions 24/7. Human agents are available Monday to Friday, 8 am to 8 pm Eastern Time, and Saturday 10 am to 4 pm. We're closed on Sundays and US public holidays.
 
 ## How to reach a person
 In the chat, ask to talk to a person at any time and we'll pass your conversation to a human agent. You can also email support@northwind.example or call +1 555 0100 during support hours.

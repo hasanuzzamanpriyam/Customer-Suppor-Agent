@@ -1,4 +1,4 @@
-"""ResolveAI UI.
+"""SupportAgent UI.
 
 Run from the project root, with the backend already running:
     uv run streamlit run frontend/app.py
@@ -14,7 +14,7 @@ from urllib.parse import quote
 import httpx
 import streamlit as st
 
-API_URL = os.getenv("RESOLVEAI_API_URL", "http://localhost:8000").rstrip("/")
+API_URL = os.getenv("SupportAgent_API_URL", "http://localhost:8000").rstrip("/")
 POLL_SECONDS = 3
 
 SUGGESTIONS = [
@@ -25,7 +25,7 @@ SUGGESTIONS = [
 ]
 
 st.set_page_config(
-    page_title="ResolveAI",
+    page_title="SupportAgent",
     page_icon="✨",
     layout="centered",
     initial_sidebar_state="expanded",
@@ -287,7 +287,7 @@ def agent_view() -> None:
 with st.sidebar:
     html(
         '<div class="rai-brand"><div class="rai-logo">R</div><div>'
-        '<div class="rai-brand-name">ResolveAI</div>'
+        '<div class="rai-brand-name">SupportAgent</div>'
         '<div class="rai-brand-tag">Customer support, solved</div></div></div>'
     )
     view = st.radio(

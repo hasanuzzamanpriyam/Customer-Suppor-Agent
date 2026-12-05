@@ -3050,7 +3050,7 @@ wheels = [
 ]
 
 [[package]]
-name = "resolveai"
+name = "SupportAgent"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
