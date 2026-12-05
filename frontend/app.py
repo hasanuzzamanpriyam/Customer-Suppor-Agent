@@ -306,3 +306,4 @@ if view.endswith("Customer chat"):
     customer_view()
 else:
     agent_view()
+
